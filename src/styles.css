@@ -3384,6 +3384,12 @@ p {
   color: #ffffff;
 }
 
+.subject-big[data-subject='bio'] .subject-badge,
+.subject-head[data-subject='bio'] .subject-badge {
+  background: #246444;
+  color: #ffffff;
+}
+
 [data-theme='pixel'] .subject-badge {
   border-radius: 0;
   box-shadow: 4px 4px 0 #0a0d1a;

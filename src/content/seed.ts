@@ -1,4 +1,5 @@
 import type { Lang, Subject, Topic } from '../types';
+import { BIOLOGY_GRADE5 } from './biology5';
 import { DICTATION_GRADE3, DICTATION_GRADE5 } from './dictation';
 import { ENGLISH_GRADE3 } from './english3';
 import { ENGLISH_GRADE5 } from './english5';
@@ -19,6 +20,7 @@ export const SUBJECTS: Subject[] = [
   { id: 'mat', name: 'Matematyka', short: '123', island: 'Wyspa Matematyki' },
   { id: 'ang', name: 'Angielski', short: 'ENG', island: 'Wyspa Angielskiego', lang: 'en' },
   { id: 'his', name: 'Historia', short: 'HIS', island: 'Wyspa Historii' },
+  { id: 'bio', name: 'Biologia', short: 'BIO', island: 'Wyspa Biologii' },
   { id: 'prz', name: 'Przyroda', short: 'PRZ', island: 'Wyspa Przyrody' },
   { id: 'inne', name: 'Inne', short: 'INNE', island: 'Wyspa Różności' },
 ];
@@ -218,6 +220,7 @@ export const BUILTIN_TOPICS: Topic[] = [
   ...ENGLISH_GRADE3,
   ...HISTORY_GRADE5,
   ...HISTORY_GREECE5,
+  ...BIOLOGY_GRADE5,
 ].map((t) => ({
   ...t,
   guide: GUIDES[t.id] ?? t.guide,

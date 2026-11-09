@@ -3,18 +3,15 @@ import { GREECE_COMPARISON, GREECE_DATES, GREECE_FLASHCARDS, HISTORY_CHAPTER2, H
 import { chapterExamFor } from '../content/chapterExams';
 import type { ParsedTopic } from '../types';
 import { practice, useApp } from './hooks';
-import './history-chapter.css';
+import { ChapterFlashcards } from './ChapterFlashcards';
 
 /** Narzędzia jednego rozdziału; nie dopisują ocen ani punktów za odsłonięcie fiszki. */
 export function HistoryChapterTools({ topics }: { topics: ParsedTopic[] }) {
   const { go } = useApp();
   const [view, setView] = useState<'cards' | 'dates' | 'compare'>('cards');
-  const [card, setCard] = useState(0);
-  const [revealed, setRevealed] = useState(false);
   const exam = chapterExamFor('his', topics);
   const first = topics.find((t) => t.id === HISTORY_GREECE5[0].id);
   const recap = topics.find((t) => t.id === HISTORY_GREECE5[HISTORY_GREECE5.length - 1].id);
-  const move = (n: number) => { setCard(n); setRevealed(false); };
   return <section className="card greece-tools" aria-label="Pomoc w nauce starożytnej Grecji">
     <div>
       <span className="label">Rozdział 2 · Starożytna Grecja</span>
@@ -33,16 +30,7 @@ export function HistoryChapterTools({ topics }: { topics: ParsedTopic[] }) {
         <button className="btn btn-sm" aria-pressed={view === 'dates'} onClick={() => setView('dates')}>Oś czasu</button>
         <button className="btn btn-sm" aria-pressed={view === 'compare'} onClick={() => setView('compare')}>Ateny a Sparta</button>
       </div>
-      {view === 'cards' && <div className="greece-flashcard" aria-label="Fiszki do samodzielnej powtórki">
-        <p className="muted">Powiedz odpowiedź własnymi słowami. Dopiero potem ją odsłoń. Fiszki nie są oceniane.</p>
-        <small>Fiszka {card + 1} z {GREECE_FLASHCARDS.length}</small>
-        <h3>{GREECE_FLASHCARDS[card][0]}</h3>
-        {revealed ? <p className="greece-card-answer" role="status">{GREECE_FLASHCARDS[card][1]}</p> : <button className="btn btn-primary" onClick={() => setRevealed(true)}>Pokaż odpowiedź</button>}
-        <div className="greece-actions">
-          <button className="btn btn-sm" disabled={card === 0} onClick={() => move(card - 1)}>Poprzednia fiszka</button>
-          <button className="btn btn-sm" onClick={() => move(card === GREECE_FLASHCARDS.length - 1 ? 0 : card + 1)}>{card === GREECE_FLASHCARDS.length - 1 ? 'Od początku' : 'Następna fiszka'}</button>
-        </div>
-      </div>}
+      <div hidden={view !== 'cards'}><ChapterFlashcards cards={GREECE_FLASHCARDS} /></div>
       {view === 'dates' && <div className="greece-timeline">
         <p>Od dawniej do później. <b>Przed naszą erą większa liczba oznacza wcześniejszy rok.</b> Okresy oznaczone wiekiem mogą obejmować kilka punktowych dat.</p>
         <ol>{GREECE_DATES.map(([date, event]) => <li key={date}><b>{date}</b><span>{event}</span></li>)}</ol>

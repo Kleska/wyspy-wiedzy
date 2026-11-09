@@ -315,7 +315,11 @@ describe('historia i wejście rodzica', () => {
     await act(async () => { await new Promise((r) => setTimeout(r, 20)); });
     for (const digit of '123456') await click(digit);
     await act(async () => host.querySelector<HTMLButtonElement>('[aria-label="Zatwierdź"]')!.click());
-    expect(host.querySelector('.parent-layout')).not.toBeNull();
+    // Sprawdzenie PIN-u może czekać na asynchroniczny wynik Web Crypto.
+    await vi.waitFor(async () => {
+      await act(async () => {});
+      expect(host.querySelector('.parent-layout')).not.toBeNull();
+    });
     expect(host.querySelector('h1')?.textContent).toBe('Postępy: Odkrywca');
   });
   it('historia pokazuje oceny, a szczegóły przerwanego sprawdzianu nie nadają oceny', async () => {
