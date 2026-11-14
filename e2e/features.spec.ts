@@ -1793,3 +1793,36 @@ test('angielski kl. 3: Unit 1 z „Kids Can! 3” — lekcje mieszczą się na t
   await expect(page.locator('.summary')).toBeVisible();
   await snap(page, 'f94-ang3-summary');
 });
+
+test('angielski kl. 3: Unit 2 — ściąga, fiszka i pisownia w sprawdzianie', async ({ page }) => {
+  if (test.info().project.name === 'phone') await page.setViewportSize({ width: 360, height: 740 });
+  await onboard(page, 'Uczeń', 3);
+  await page.locator('.subject-big', { hasText: 'Angielski' }).click();
+  await openUnit(page, 'Unit 2');
+  const panel = page.getByRole('region', { name: 'Pomoc w nauce Unit 2' });
+  await panel.getByText('Powtórz z fiszkami', { exact: true }).click();
+  await panel.getByRole('button', { name: 'Pokaż odpowiedź' }).click();
+  await expect(panel.getByRole('status')).toHaveText('leopard');
+
+  await panel.getByRole('button', { name: 'Ściąga Unit 2' }).click();
+  await expect(page.getByRole('heading', { name: 'Słownictwo ze strony 22' })).toBeVisible();
+  await expect(page.getByText('No, it hasn’t.', { exact: true }).first()).toBeVisible();
+  await page.getByRole('button', { name: 'Wróć', exact: true }).click();
+
+  await panel.getByRole('button', { name: 'Sprawdzian B · 24 pytania' }).click();
+  await expect(page.getByText('Pytanie 1 z 24')).toBeVisible();
+  for (let i = 0; i < 24; i++) {
+    if (await page.getByRole('heading', { name: 'Zapisz z pamięci: „szop pracz”.', exact: true }).count()) {
+      await page.locator('input.gap').fill('racoon');
+      await page.getByRole('button', { name: 'Sprawdź', exact: true }).click();
+      await expect(page.locator('.pr-foot.bad')).toContainText('raccoon');
+      return;
+    }
+    await answerAny(page);
+    await page.getByRole('button', { name: 'Sprawdź', exact: true }).click();
+    await expect(page.locator('.pr-foot[role="status"]')).toBeVisible();
+    await page.waitForTimeout(750);
+    await page.getByRole('button', { name: 'Dalej', exact: true }).click();
+  }
+  throw new Error('W wariancie B zabrakło pytania o pisownię raccoon.');
+});

@@ -2,6 +2,7 @@ import type { Lang, Subject, Topic } from '../types';
 import { BIOLOGY_GRADE5 } from './biology5';
 import { DICTATION_GRADE3, DICTATION_GRADE5 } from './dictation';
 import { ENGLISH_GRADE3 } from './english3';
+import { ENGLISH3_UNIT2_TOPICS } from './english3Unit2';
 import { ENGLISH_GRADE5 } from './english5';
 import { GUIDES } from './guides';
 import { HISTORY_GRADE5 } from './history5';
@@ -218,6 +219,7 @@ export const BUILTIN_TOPICS: Topic[] = [
   ...MATH_NATURAL5,
   ...ENGLISH_GRADE5,
   ...ENGLISH_GRADE3,
+  ...ENGLISH3_UNIT2_TOPICS,
   ...HISTORY_GRADE5,
   ...HISTORY_GREECE5,
   ...BIOLOGY_GRADE5,

@@ -489,7 +489,7 @@ describe('tryb nauki: lekcje', () => {
   });
 
   it('angielski kl. 3 (Kids Can! 3, Unit 1): słówka z pisownią, lekcje, ściągi, bez powtórzonych zadań', () => {
-    const g3 = BUILTIN_TOPICS.filter((t) => t.subject === 'ang' && t.grades?.includes(3));
+    const g3 = BUILTIN_TOPICS.filter((t) => t.subject === 'ang' && t.grades?.includes(3) && t.unit === 'Unit 1');
     expect(g3.map((t) => t.id)).toEqual(['b-a3-u1-sporty', 'b-a3-u1-joga', 'b-a3-u1-pisownia', 'b-a3-u1-i-play', 'b-a3-u1-do-you']);
     for (const t of g3) {
       expect(t.unit, t.title).toBe('Unit 1');
