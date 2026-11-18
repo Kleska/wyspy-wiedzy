@@ -326,7 +326,7 @@ describe('plan: sprawdzian próbny potwierdza opanowanie materiału', () => {
 });
 
 describe('rozdziały i kartkówki od rodzica', () => {
-  it('tematy grupują się w rozdziały w kolejności pojawiania się; angielski ma Unit 0', async () => {
+  it('tematy grupują się w rozdziały w kolejności pojawiania się; angielski ma rozdziały według klasy', async () => {
     const { groupByUnit, unitLabel } = await import('../src/engine');
     const g = groupByUnit([{ unit: 'Unit 0', id: 1 }, { unit: 'Unit 1', id: 2 }, { id: 3 }, { unit: ' Unit 0 ', id: 4 }]);
     expect(g.map((x) => [x.unit, x.topics.map((t) => t.id)])).toEqual([
@@ -359,9 +359,9 @@ describe('rozdziały i kartkówki od rodzica', () => {
       ['Ortografia', 1],
       ['Czytanie', 1],
     ]);
-    // Angielski: klasa 5 ma Unit 0, a klasa 3 — dwa działy z „Kids Can! 3”.
+    // Angielski: klasa 5 ma Unit 0 i 1, a klasa 3 — dwa działy z „Kids Can! 3”.
     expect(board('ang', 3)).toEqual([['Unit 1', 5], ['Unit 2', 6]]);
-    expect(board('ang', 5).map((x) => x[0])).toEqual(['Unit 0']);
+    expect(board('ang', 5).map((x) => x[0])).toEqual(['Unit 0', 'Unit 1']);
     expect(board('pl', 5)).toEqual([
       ['Gramatyka', 4],
       ['Ortografia', 3],

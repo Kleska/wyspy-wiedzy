@@ -4,6 +4,7 @@ import { DICTATION_GRADE3, DICTATION_GRADE5 } from './dictation';
 import { ENGLISH_GRADE3 } from './english3';
 import { ENGLISH3_UNIT2_TOPICS } from './english3Unit2';
 import { ENGLISH_GRADE5 } from './english5';
+import { ENGLISH5_UNIT1_TOPICS } from './english5Unit1';
 import { GUIDES } from './guides';
 import { HISTORY_GRADE5 } from './history5';
 import { HISTORY_GREECE5 } from './historyGreece5';
@@ -218,6 +219,7 @@ export const BUILTIN_TOPICS: Topic[] = [
   ...MATH_GRADE5,
   ...MATH_NATURAL5,
   ...ENGLISH_GRADE5,
+  ...ENGLISH5_UNIT1_TOPICS,
   ...ENGLISH_GRADE3,
   ...ENGLISH3_UNIT2_TOPICS,
   ...HISTORY_GRADE5,
