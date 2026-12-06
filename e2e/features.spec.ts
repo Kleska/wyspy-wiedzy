@@ -1568,11 +1568,16 @@ test('lektury: dział w języku polskim, lekcja ze streszczeniem mieści się na
   // Strona powtórki działu: plan wydarzeń (same tytuły punktów streszczenia) i bohaterowie.
   await openSubjectMore(page);
   await page.getByRole('button', { name: /^Powtórka: Lektury/ }).click();
-  await expect(page.getByRole('heading', { name: 'Plan wydarzeń' })).toBeVisible();
-  const plan = page.locator('.sheet-list', { has: page.getByRole('heading', { name: 'Plan wydarzeń' }) }).locator('li');
+  const bookReview = page.locator('.sheet-topic', { has: page.getByRole('heading', { name: 'Chłopcy z Placu Broni: wydarzenia' }) });
+  await expect(bookReview.getByRole('heading', { name: 'Plan wydarzeń' })).toBeVisible();
+  const plan = bookReview.locator('.sheet-list', { has: page.getByRole('heading', { name: 'Plan wydarzeń' }) }).locator('li');
   await expect(plan).toHaveCount(12);
   await expect(plan.first()).toHaveText('Einstand');
   await expect(plan.last()).toHaveText('Koniec placu');
+  const narniaReview = page.locator('.sheet-topic', { has: page.getByRole('heading', { name: 'Lew, czarownica i stara szafa: streszczenie i plan wydarzeń' }) });
+  const narniaPlan = narniaReview.locator('.sheet-list', { has: page.getByRole('heading', { name: 'Plan wydarzeń' }) }).locator('li');
+  await expect(narniaPlan).toHaveCount(9);
+  await expect(narniaPlan.last()).toHaveText('Powrót przez szafę');
   await expect(page.getByRole('heading', { name: 'Czerwone Koszule i dorośli' })).toBeVisible();
   await snap(page, 'f84-lektura-review', true);
   await page.getByRole('button', { name: 'Wróć', exact: true }).click();

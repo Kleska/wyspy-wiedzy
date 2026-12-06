@@ -250,4 +250,174 @@ wybierz: Kto w powieści zachował się honorowo, choć był przeciwnikiem? | *F
 `,
 );
 
-export const LEKTURY_GRADE5: Topic[] = [CHLOPCY_BOHATEROWIE, CHLOPCY_WYDARZENIA, CHLOPCY_OMOWIENIE];
+const NARNIA = 'Lew, czarownica i stara szafa';
+
+const NARNIA_BOHATEROWIE = lektura(
+  'b-p5-lek-narnia-bohaterowie', 120, `${NARNIA}: bohaterowie`,
+  'Rozpoznaj postacie po ich decyzjach. Zastanów się, jak jeden czyn może zmienić twoją ocenę bohatera.',
+  [5], `
+wybierz: Kto z rodzeństwa pierwszy spotkał fauna pod latarnią? | *Łucja | Edmund | Piotr | Zuzanna !! Łucja odkryła przejście w szafie i sama poznała Tumnusa.
+wpisz: Jak nazywał się faun, który zaprosił Łucję na herbatę? >> Pan [Tumnus]. !! Tumnus ugościł Łucję i opowiedział jej o życiu w Narnii.
+wybierz: Co Tumnus miał zrobić na rozkaz Czarownicy? | *wydać jej napotkanego człowieka | strzec Kamiennego Stołu | odszukać Białego Jelenia !! Tumnus miał zatrzymać człowieka dla Czarownicy. Spotkanie z Łucją zmieniło jego decyzję.
+wybierz: Który czyn najlepiej świadczy o odwadze Tumnusa? | *pomaga Łucji wrócić, choć grozi mu kara | zaprasza gościa na herbatę | opowiada o dawnych tańcach !! Faun rozumie ryzyko, a mimo to odprowadza dziewczynkę do latarni.
+wybierz: Czego Edmund spodziewał się po wizycie u Czarownicy? | *słodyczy i władzy nad rodzeństwem | pomocy w odnalezieniu profesora | lekarstwa dla Łucji !! Czarownica wykorzystała jego łakomstwo i pragnienie, by być ważniejszym od brata.
+wybierz: Jak Edmund zachował się wobec Łucji po ich powrocie z Narnii? | *udał, że oboje wymyślili historię | poprosił Piotra, by uwierzył siostrze | od razu przyznał się do spotkania na saniach !! Edmund sam widział Narnię. Jego słowa sprawiły, że siostrze jeszcze trudniej było przekonać pozostałych.
+wybierz: Kto podpowiada starszym dzieciom, żeby potraktowały opowieść Łucji poważnie? | *Profesor | pan Bóbr | Tumnus !! Profesor zna Łucję jako prawdomówną osobę i zachęca Piotra i Zuzannę do namysłu.
+pary: Połącz postać z jej rolą. >> Tumnus = przyjaciel Łucji ; Aslan = lew i obrońca Narnii ; Biała Czarownica = władczyni utrzymująca zimę ; pan Bóbr = przewodnik dzieci !! Każde z tych spotkań zmienia drogę rodzeństwa.
+wybierz: Kto oferuje dzieciom schronienie i wyjaśnia przepowiednię? | *państwo Bobrowie | Profesor i jego gospodyni | Biała Czarownica i karzeł !! W domu Bobrów dzieci dowiadują się o Aslanie i czterech tronach.
+wybierz: Jakiego wyboru dokonał Aslan, gdy Czarownica zażądała życia Edmunda? | *zgodził się umrzeć w jego miejsce | polecił mu opuścić Narnię | oddał Czarownicy tron Piotra !! Aslan sam przyjął karę, która groziła zdrajcy.
+wybierz: Który prezent otrzymał Piotr od Świętego Mikołaja? | *miecz i tarczę | łuk i róg | sztylet i lekarstwo !! Piotr korzysta później z miecza, gdy Zuzannie zagraża wilk.
+wybierz: Która z sióstr dostała róg do wzywania pomocy? | *Zuzanna | Łucja !! Zuzanna otrzymała także łuk ze strzałami. Dźwięk rogu alarmuje Piotra o niebezpieczeństwie.
+wybierz: Który dar umożliwił Łucji ratowanie rannych? | *buteleczka z leczniczym napojem | róg | tarcza !! Kilka kropli napoju pomaga rannemu Edmundowi, a potem także innym poszkodowanym.
+wybierz: Które dziecko było nieobecne przy rozdawaniu darów przez Mikołaja? | *Edmund | Piotr | Łucja | Zuzanna !! Edmund wcześniej odłączył się od rodzeństwa i poszedł do Czarownicy.
+wpisz: Wpisz imię najstarszego z czworga rodzeństwa. >> [Piotr|Peter] !! Piotr jest najstarszy, po nim są Zuzanna, Edmund i Łucja.
+wybierz: Co odróżnia sposób rządzenia Czarownicy od postępowania Aslana? | *Czarownica wymusza posłuszeństwo strachem | Czarownica wybacza przeciwnikom | Aslan zamienia nieposłusznych w kamień !! Kamienne postacie na dziedzińcu jej zamku pokazują, co grozi za sprzeciw.
+wybierz: Który bohater na polu bitwy niszczy przedmiot zagrażający innym? | *Edmund | Piotr | Tumnus !! Edmund łamie różdżkę, którą Czarownica zamienia walczących w kamień.
+wybierz: Które dwie osoby towarzyszą Aslanowi w drodze na jego ostatnie spotkanie z Czarownicą? | *Łucja i Zuzanna | Piotr i Edmund | pan Bóbr i Profesor !! Siostry idą z lwem część drogi, a później zostają w pobliżu Kamiennego Stołu.
+wybierz: Kto przywraca życie zaklętym w kamień mieszkańcom zamku? | *Aslan | Łucja | Święty Mikołaj !! Oddech Aslana zdejmuje czar. Napój Łucji ma inne zastosowanie i leczy rany.
+pary: Dopasuj czyn do postaci. >> Łucja = leczy rannych ; Edmund = rozbija różdżkę ; Piotr = rusza na ratunek Zuzannie ; Zuzanna = dmie w róg !! W obliczu zagrożenia każde z rodzeństwa ma inne zadanie.
+`, `
+Łucja mówi prawdę o szafie mimo kpin. Edmund początkowo ją krzywdzi, lecz po uratowaniu przeprasza i ryzykuje życie, łamiąc różdżkę.
+Zuzanna wzywa pomoc rogiem. Piotr przybiega i broni siostry przed wilkiem.
+Tumnus ryzykuje karę, by ocalić Łucję. Bobrowie udzielają dzieciom schronienia i pomagają im dotrzeć do Aslana.
+Aslan oddaje życie za Edmunda. Biała Czarownica chce utrzymać władzę i zamienia przeciwników w kamień.
+`, `
+# Najważniejsze
+O postaci najwięcej mówi chwila, w której musi wybrać. Tumnus może wykonać rozkaz albo narazić się władczyni, żeby pomóc Łucji.
+Piotr, Zuzanna, Edmund i Łucja noszą nazwisko Pevensie. Opisując Edmunda, porównaj jego decyzje przed spotkaniem z Aslanem i po nim.
+## Bohaterowie
+Łucja: Najmłodsza. Broni prawdy o Narnii. Leczy Edmunda i innych rannych.
+Edmund: Daje się skusić Czarownicy. Po uratowaniu prosi rodzeństwo o wybaczenie. W bitwie staje po ich stronie.
+Zuzanna: Starsza siostra Łucji. W obliczu niebezpieczeństwa korzysta z rogu, a w trudnej chwili towarzyszy Aslanowi.
+Piotr: Najstarszy z rodzeństwa bierze odpowiedzialność za pozostałych. Na dźwięk rogu biegnie ratować Zuzannę.
+Tumnus: Faun obiecał służyć Czarownicy. Gdy poznaje Łucję, postanawia ją ocalić i płaci za to wolnością.
+Państwo Bobrowie: Przyjmują dzieci, tłumaczą im znaczenie przepowiedni i ruszają z nimi na spotkanie z Aslanem.
+Aslan: Potężny lew. Wykorzystuje swoją siłę, żeby ratować innych. Potrafi też przebaczyć.
+Biała Czarownica: Utrzymuje w Narnii zimę. Jednych zwabia obietnicami, innych zastrasza swoją różdżką.
+## Dary Świętego Mikołaja
+Piotr: Miecz i tarcza.
+Zuzanna: Łuk, strzały i róg do wzywania pomocy.
+Łucja: Sztylet oraz buteleczka z leczniczym napojem.
+# Tak / nie tak
+tak: Tumnus zmienia decyzję. | nie: Tumnus od początku planuje ratować Łucję. | bo: Przy herbacie wyznaje, jaki rozkaz miał wykonać.
+tak: Łucja leczy rany. | nie: Łucja napojem odczarowuje posągi. | bo: Posągi ożywają pod wpływem oddechu Aslana.
+tak: Edmund chce zostać księciem. | nie: Edmund idzie do zamku wyłącznie po jedzenie. | bo: Pociąga go również obietnica władzy.
+# Zapamiętaj
+Podaj cechę i przykład. Po zdaniu „Tumnus jest odważny” dopowiedz, co zrobił dla Łucji i co mu za to groziło.
+# Sprawdź się
+wybierz: Jaką cechę Łucji widać, gdy pozostali odrzucają jej opowieść? | *prawdomówność | chęć zysku | zazdrość !! Łucja pozostaje przy tym, czego sama doświadczyła.
+wybierz: Co łączy Piotra broniącego siostry i Łucję leczącą brata? | *troska o bliskich | pragnienie nagrody | unikanie trudności !! Każde podejmuje inne działanie, lecz oboje odpowiadają na cudze zagrożenie.
+`);
+
+const NARNIA_WYDARZENIA = lektura(
+  'b-p5-lek-narnia-wydarzenia', 121, `${NARNIA}: streszczenie i plan wydarzeń`,
+  'Opowiedz przygodę rodzeństwa od początku do końca. Przy każdym zwrocie akcji przypomnij sobie jego przyczynę.',
+  [5], `
+wybierz: Dlaczego dzieci wyjeżdżają z Londynu? | *grożą im naloty | Profesor zaprasza je na zawody | szukają zaginionego fauna !! Trwa II wojna światowa. Wiejski dom ma dać rodzeństwu schronienie.
+wybierz: Gdzie Łucja odkrywa przejście do innego świata? | *w szafie w domu Profesora | pod mostem w Londynie | za drzwiami zamku !! Między ubraniami Łucja wyczuwa gałęzie i wychodzi do lasu.
+wybierz: Jaki znak pomaga Łucji odnaleźć drogę do szafy? | *latarnia w lesie | tama na rzece | Kamienny Stół !! To w pobliżu latarni zaczyna się jej pierwsza wyprawa.
+pary: Ułóż początek przygody. Połącz numer z wydarzeniem. >> 1 = wyjazd na wieś ; 2 = spotkanie Łucji z faunem ; 3 = spotkanie Edmunda z Czarownicą ; 4 = wspólne wejście czworga dzieci !! Najpierw Narnię poznaje Łucja, po niej Edmund, a dopiero później cała czwórka wchodzi tam razem.
+wybierz: Co zastaje rodzeństwo w domu Tumnusa po wspólnym wejściu do Narnii? | *ślady zniszczenia i wiadomość o aresztowaniu | ucztę z okazji końca zimy | zaproszenie na koronację !! Kara spotkała fauna za pomoc udzieloną człowiekowi.
+wybierz: Skąd Edmund wymyka się do zamku Czarownicy? | *z domu Bobrów | z obozu Aslana | z sali tronowej !! Odchodzi, kiedy rodzeństwo gości u Bobrów, i zdradza Czarownicy to, co tam usłyszał.
+wybierz: Co podczas wędrówki wskazuje, że czary władczyni słabną? | *topnieje śnieg i budzą się rośliny | zamiera rzeka i zapada noc | z lasu znika latarnia !! Odwilż przerywa nienaturalnie długą zimę.
+wybierz: Co dzieje się z Edmundem u Czarownicy? | *staje się jej więźniem | od razu otrzymuje koronę | obejmuje dowództwo nad wilkami !! Obietnica wyniesienia okazuje się przynętą.
+wybierz: Jak Edmund odzyskuje wolność? | *uwalniają go wysłannicy Aslana | Czarownica spełnia daną mu obietnicę | sam ucieka do Anglii !! Uratowany chłopiec wraca do rodzeństwa i je przeprasza.
+wpisz: Na czym Czarownica zabija Aslana? >> Na Kamiennym [Stole]. !! W tym miejscu Aslan dobrowolnie zajmuje miejsce Edmunda.
+wybierz: Co o świcie dzieje się z Kamiennym Stołem? | *pęka | zamienia się w lód | znika pod wodą !! Siostry słyszą huk. Wkrótce widzą przed sobą żywego Aslana.
+wybierz: Dokąd Aslan zabiera siostry po swoim powrocie do życia? | *do zamku Czarownicy | do domu Profesora | do domu Bobrów !! Tam przywraca życie zaklętym mieszkańcom Narnii.
+pary: Uporządkuj wydarzenia od zdrady do zwycięstwa. >> 1 = odejście Edmunda od Bobrów ; 2 = uratowanie Edmunda ; 3 = ofiara przy Kamiennym Stole ; 4 = przybycie Aslana z odsieczą !! Uwolnienie chłopca nie kończy sporu o karę za zdradę. Aslan musi jeszcze zmierzyć się z żądaniem Czarownicy.
+wybierz: Jaki skutek ma zniszczenie różdżki w bitwie? | *Czarownica traci narzędzie do zamieniania walczących w kamień | posągi w zamku natychmiast ożywają same | na polu bitwy pojawia się Mikołaj !! Edmund odbiera jej groźną przewagę i sam zostaje ciężko ranny.
+wybierz: Dlaczego na pole bitwy przybywają posiłki z zamku Czarownicy? | *Aslan odczarował więźniów | Edmund otworzył szafę | rodzeństwo wróciło z Anglii z wojskiem !! Uwolnieni mieszkańcy mogą teraz pomóc obrońcom Narnii.
+wybierz: Które wydarzenie następuje dopiero po pokonaniu Czarownicy? | *koronacja rodzeństwa | wręczenie rogu przez Mikołaja | ucieczka z domu Bobrów !! Po zwycięstwie czworo dzieci zasiada na tronach w nadmorskim zamku.
+wybierz: Co po latach prowadzi dorosłe rodzeństwo w okolice latarni? | *pościg za Białym Jeleniem | wieść o porwaniu Tumnusa | poszukiwanie różdżki !! Podczas polowania dawni przybysze odnajdują drogę do Anglii.
+wybierz: W jakim wieku wraca rodzeństwo do domu Profesora? | *w tym samym dziecięcym wieku, w którym weszło do szafy | jako dorośli monarchowie | jako niemowlęta !! W Narnii dorastają, ale w Anglii wracają do chwili swojego zniknięcia.
+pary: Połącz miejsce z wydarzeniem. >> las przy latarni = pierwsze spotkanie z Tumnusem ; dom Bobrów = opowieść o przepowiedni ; Kamienny Stół = ofiara Aslana ; nadmorski zamek = koronacja !! Miejsca pomagają odtworzyć kolejne etapy wyprawy.
+wybierz: Która kolejność jest właściwa? | *pęknięcie Stołu, uwolnienie posągów, koronacja | uwolnienie posągów, koronacja, pęknięcie Stołu | koronacja, pęknięcie Stołu, uwolnienie posągów !! Dopiero po powrocie do życia lew ożywia posągi. Koronacja następuje po zwycięstwie.
+`, `
+Podczas wojny Piotr, Zuzanna, Edmund i Łucja trafiają do domu Profesora. Łucja odkrywa w szafie drogę do Narnii, gdzie Biała Czarownica sprowadziła niekończącą się zimę. Gdy cała czwórka przechodzi przez szafę, Edmund zdradza rodzeństwo, skuszony obietnicą władzy.
+Wysłannicy Aslana ratują chłopca. Lew dobrowolnie umiera za niego na Kamiennym Stole i o świcie wraca do życia. W bitwie Edmund łamie różdżkę władczyni, a Aslan z uwolnionymi mieszkańcami przychodzi z pomocą. Po zwycięstwie rodzeństwo obejmuje cztery trony. Po latach rządów wraca przez szafę do Anglii, znów jako dzieci.
+`, `
+# Najważniejsze
+Łucja pierwsza opowiada o Narnii. Edmund także tam trafia, ale zaprzecza jej słowom. Kiedy cała czwórka przechodzi przez szafę, każde dziecko musi zdecydować, komu zaufać.
+Gdy opowiadasz o Kamiennym Stole, wyjaśnij, dlaczego Aslan tam poszedł i co zmienił jego powrót.
+## Streszczenie i plan wydarzeń
+Wyjazd z Londynu: Podczas wojny dzieci znajdują schronienie na wsi u Profesora.
+Przejście za futrami: Łucja wychodzi z szafy do zimowego lasu. Faun Tumnus pomaga jej bezpiecznie wrócić.
+Obietnica na saniach: Edmund spotyka Czarownicę, która częstuje go zaczarowanym ptasim mleczkiem i obiecuje mu władzę.
+W domu Bobrów: Cała czwórka trafia do Narnii. Bobrowie opowiadają o Aslanie. Edmund wymyka się do Czarownicy.
+Odwilż i ratunek: Podczas wędrówki pozostałych dzieci śnieg zaczyna topnieć. Wysłannicy Aslana odbijają Edmunda, który przeprasza rodzeństwo.
+Noc przy Kamiennym Stole: Czarownica żąda kary za zdradę. Aslan dobrowolnie oddaje za chłopca życie. O świcie stół pęka, a lew wraca do życia.
+Odczarowanie i bitwa: Aslan ożywia posągi. Edmund łamie różdżkę Czarownicy. Lew przybywa z pomocą, a po zwycięstwie Łucja leczy rannych.
+Cztery trony: Piotr, Zuzanna, Edmund i Łucja zostają koronowani w zamku Ker-Paravel i przez lata władają Narnią.
+Powrót przez szafę: W pogoni za Białym Jeleniem rodzeństwo odnajduje latarnię. Po drugiej stronie szafy znów są dziećmi.
+# Tak / nie tak
+tak: Tumnusa zatrzymano przed wizytą całej czwórki w jego grocie. | nie: Dzieci widziały jego aresztowanie. | bo: W grocie zastają już wiadomość o zatrzymaniu.
+tak: Aslan ratuje Edmunda, zanim nastąpi koronacja. | nie: Edmund najpierw zostaje królem i sam uchyla wyrok. | bo: Koronacja zamyka walkę o uwolnienie Narnii.
+tak: Rodzeństwo dorosło w Narnii. | nie: W Anglii szukano dzieci przez wszystkie te lata. | bo: Czas obu światów płynie inaczej.
+# Zapamiętaj
+Opowiedz historię, posługując się pięcioma przedmiotami. Zacznij od szafy, potem przypomnij sobie sanie, Kamienny Stół, różdżkę i cztery trony.
+# Sprawdź się
+wybierz: Czego dowodzą futra, których po latach dotykają władcy w lesie? | *zbliżają się do przejścia między światami | zaczęła się druga zima | Czarownica ukryła tam swój płaszcz !! Droga powrotna prowadzi przez wnętrze szafy.
+wybierz: Co wydarzyło się wcześniej niż ucieczka Edmunda z domu Bobrów? | *spotkanie Edmunda z Czarownicą na saniach | pęknięcie Stołu | odczarowanie Tumnusa !! To właśnie wcześniejsze obietnice Czarownicy skłoniły chłopca do odejścia.
+`);
+
+const NARNIA_OMOWIENIE = lektura(
+  'b-p5-lek-narnia-omowienie', 122, `${NARNIA}: co warto umieć na sprawdzian`,
+  'Powtórz wiadomości o autorze, świecie przedstawionym i motywach. Przećwicz uzasadnianie odpowiedzi sceną z lektury.',
+  [5], `
+wpisz: Uzupełnij nazwisko autora lektury. >> Clive Staples [Lewis]. !! Skrót C.S. oznacza dwa imiona autora.
+wybierz: Jak nazywa się cykl, do którego należy powieść? | *Opowieści z Narnii | Opowieści z Olimpu | Kroniki Prydainu !! Narnia to kraina, której dzieje łączą książki cyklu C.S. Lewisa.
+wybierz: Które określenie najlepiej opisuje gatunek utworu? | *powieść fantasy | pamiętnik historyczny | komedia sceniczna !! Rozbudowana opowieść prowadzi do wymyślonej krainy, w której magia wpływa na bieg zdarzeń.
+wybierz: W jakim okresie historycznym rozpoczyna się akcja w Anglii? | *podczas II wojny światowej | podczas I wojny światowej | w średniowieczu !! Dzieci wyjeżdżają z Londynu, żeby uniknąć niebezpieczeństwa nalotów.
+wybierz: Co tworzy realistyczną część świata przedstawionego? | *wyjazd dzieci z zagrożonego miasta | mówiący faun | wyrastające w szafie leśne drzewa !! Ewakuacja londyńskich dzieci ma związek z rzeczywistymi warunkami wojny.
+wybierz: Który szczegół najlepiej uzasadnia zaliczenie utworu do fantasy? | *oddech lwa przywraca życie posągom | dzieci mieszkają w starym domu | między braćmi dochodzi do kłótni !! Odczarowanie zaklętych postaci wymaga nadnaturalnej mocy.
+wybierz: Kto opowiada o przygodach rodzeństwa? | *narrator mówiący o dzieciach w trzeciej osobie | Łucja w swoim dzienniku | Edmund w liście do Profesora !! Narrator śledzi różne postacie i zna także myśli Edmunda, kiedy chłopiec jest sam.
+wybierz: Jaką funkcję w opowieści pełni szafa? | *łączy świat codzienny ze światem fantastycznym | wyznacza miejsce koronacji | przechowuje dary Mikołaja !! Za zwyczajnymi ubraniami znajduje się przejście do Narnii.
+wybierz: Dlaczego Czarownica obawia się pojawienia czworga dzieci? | *przepowiednia łączy ich panowanie z końcem jej władzy | dzieci znają drogę do Londynu | Profesor jest ich sprzymierzeńcem !! Cztery trony mają objąć dwaj synowie Adama i dwie córki Ewy.
+wybierz: Co w przepowiedni oznaczają określenia „synowie Adama” i „córki Ewy”? | *ludzi | fauny i centaury | mieszkańców zamku zaklętych w kamień !! W wydarzeniach powieści chodzi o dwóch braci i dwie siostry.
+wybierz: Która scena najlepiej ilustruje motyw poświęcenia? | *Aslan godzi się ponieść karę za Edmunda | Edmund próbuje zaczarowanych słodyczy | dzieci oglądają dom Profesora !! Aslan zna koszt swojego wyboru i dobrowolnie zgadza się go ponieść dla innej osoby.
+wybierz: Co sprawia, że według dawnego prawa Aslan może wrócić do życia? | *niewinny dobrowolnie oddał życie za zdrajcę | rozbito różdżkę przed jego śmiercią | rodzeństwo zdążyło już objąć trony !! Czarownica znała prawo dotyczące zdrady, ale nie rozumiała mocy dobrowolnej ofiary.
+wybierz: Co najlepiej uzasadnia zdanie „Edmund się zmienił”? | *najpierw zdradza bliskich dla nagrody, później ryzykuje dla nich życie | raz jedzie saniami, a raz idzie pieszo | najpierw lubi słodycze, potem nosi koronę !! Zestawienie decyzji pokazuje zmianę jego stosunku do innych.
+wybierz: Jak można odczytać znaczenie odwilży? | *wraca nadzieja na wolność | zbliża się wyjazd dzieci z Londynu | zapowiada się dłuższe panowanie Czarownicy !! Wraz z nadejściem Aslana słabnie zaklęcie utrzymujące zimę.
+wybierz: Jaki szczegół najdobitniej pokazuje brak wolności pod rządami Czarownicy? | *jej przeciwnicy stoją w zamku jako posągi | las rośnie wokół latarni | władcy mieszkają nad morzem !! Zamienianie poddanych w kamień pozwala jej uciszać sprzeciw.
+wybierz: Który przykład pasuje do motywu przebaczenia? | *rodzeństwo przyjmuje przeprosiny Edmunda | Zuzanna dostaje łuk | dzieci jadą pociągiem na wieś !! Po uwolnieniu chłopca jego bliscy pozwalają mu odbudować więź.
+wybierz: Dlaczego Tumnusa można nazwać przyjacielem Łucji? | *wybiera jej bezpieczeństwo, choć sam naraża się na karę | imponuje jej grą na instrumencie | zna imię władczyni zimy !! Ten przykład pokazuje cenę, jaką faun gotów jest ponieść dla przyjaciółki.
+pary: Połącz motyw ze sceną, która go pokazuje. >> pokusa = obietnice dla Edmunda ; poświęcenie = noc przy Kamiennym Stole ; nadzieja = pierwsza odwilż ; odpowiedzialność = pomoc Łucji kolejnym rannym !! Na sprawdzianie po nazwaniu motywu przywołaj wydarzenie, w którym można go dostrzec.
+wybierz: Która odpowiedź zawiera i cechę, i dowód z książki? | *Łucja jest troskliwa, bo po bitwie leczy rannych swoim lekarstwem. | Łucja jest najmłodszą z rodzeństwa. | Łucja znajduje szafę w domu Profesora. !! Leczenie rannych pokazuje, w jaki sposób Łucja troszczy się o innych.
+wybierz: Co najlepiej wyjaśnia rolę czterech tronów w zakończeniu? | *spełnia się przepowiednia o wspólnych rządach rodzeństwa | każde dziecko zakłada oddzielną Narnię | Profesor po latach odzyskuje zamek !! Koronacja całej czwórki potwierdza koniec panowania Czarownicy.
+`, `
+Autorem jest Clive Staples Lewis. „Lew, czarownica i stara szafa” należy do cyklu „Opowieści z Narnii”. To powieść fantasy z elementami baśni.
+Czas i miejsce akcji: Anglia podczas II wojny światowej oraz Narnia. W Anglii dzieci szukają schronienia na wsi. W Narnii dorastają i obejmują cztery trony.
+Przemiana Edmunda: pragnie nagrody, zdradza, żałuje, przeprasza i łamie różdżkę, narażając życie.
+Poświęcenie: niewinny Aslan oddaje życie za zdrajcę. Przebaczenie: Edmund może wrócić do rodziny i naprawić wyrządzone zło.
+Symbolika: długa zima to obraz zniewolenia. Wiosnę można odczytać jako powrót wolności i nadziei.
+`, `
+# Najważniejsze
+C.S. Lewis zestawia dwa światy. W Anglii dzieci chronią się przed nalotami, a w Narnii spotykają mówiące zwierzęta i stają wobec magicznego prawa.
+Kiedy pytanie zaczyna się od „dlaczego” lub „uzasadnij”, nazwij przyczynę albo cechę i poprzyj ją przykładem z książki.
+## Przed sprawdzianem
+Autor i tytuł: Clive Staples Lewis napisał „Lwa, czarownicę i starą szafę”. To jedna z „Opowieści z Narnii”.
+Gatunek: To powieść fantasy. O losach postaci decydują m.in. magiczne prawa Narnii.
+Narrator: Opowiada w trzeciej osobie. Może opisać myśli Edmunda nawet wtedy, gdy jego rodzeństwa przy nim nie ma.
+Czas i przestrzeń: Dom Profesora znajduje się w wojennej Anglii. W Narnii mijają lata. Po powrocie dzieci zastają ten sam moment, w którym weszły do szafy.
+Przepowiednia: Czarownica obawia się utraty władzy, gdy dwaj chłopcy i dwie dziewczynki obejmą cztery trony w Ker-Paravel.
+## Pytania otwarte do przećwiczenia
+Czy Edmund zasłużył na drugą szansę?: Uważam, że tak. Po uwolnieniu przeprosił rodzeństwo. Podczas bitwy naraził życie, żeby złamać różdżkę i ocalić innych.
+Dlaczego Aslan poszedł na Kamienny Stół?: Czarownica żądała życia Edmunda za zdradę. Aslan był niewinny, ale dobrowolnie przyjął karę, aby chłopiec mógł żyć.
+Co może oznaczać nadejście wiosny?: Śnieg zaczyna topnieć, kiedy słabną czary władczyni. Budząca się przyroda daje mieszkańcom nadzieję na odzyskanie wolności.
+Po czym poznajesz, że to fantasy?: W zwyczajnym domu stoi szafa, za którą istnieje odrębna kraina. W tej krainie zwierzęta mówią, a oddech Aslana potrafi zdjąć zaklęcie.
+# Tak / nie tak
+tak: Słowa „Edmund jest odważny” wymagają przykładu. | nie: Wystarczy powtórzyć, że był bardzo odważny. | bo: Złamanie różdżki pokazuje, jakie ryzyko podjął dla innych.
+tak: Zima może symbolizować ucisk. | nie: Zima oznacza, że wszystkie wydarzenia w obu światach trwają kilka miesięcy. | bo: Pora roku w Narnii zależy od czarów, a czas obu światów płynie inaczej.
+tak: Aslan składa ofiarę dobrowolnie. | nie: Lew ponosi karę za własną zdradę. | bo: To Edmund zdradził, a Aslan postanowił go ocalić.
+# Zapamiętaj
+Zasłoń przykładową odpowiedź. Ułóż dwa własne zdania. W pierwszym odpowiedz na pytanie, w drugim przywołaj scenę, która uzasadnia twoje zdanie.
+# Sprawdź się
+wybierz: Jaka scena najlepiej uzupełni zdanie „Piotr bierze odpowiedzialność za innych, ponieważ…”? | *słysząc róg Zuzanny, przybiega jej z pomocą | jest najstarszy w rodzinie | pierwszy raz widzi zamek !! Działanie w obronie siostry jest konkretnym dowodem odpowiedzialności.
+wybierz: Który fakt z zakończenia pozwala porównać czas obu światów? | *po latach panowania rodzeństwo wraca do Anglii jako dzieci | rodzeństwo ma do dyspozycji cztery trony | na polowaniu pojawia się jeleń !! Wiek bohaterów po obu stronach szafy ujawnia różnicę w upływie czasu.
+`);
+
+export const LEKTURY_GRADE5: Topic[] = [
+  CHLOPCY_BOHATEROWIE, CHLOPCY_WYDARZENIA, CHLOPCY_OMOWIENIE,
+  NARNIA_BOHATEROWIE, NARNIA_WYDARZENIA, NARNIA_OMOWIENIE,
+];

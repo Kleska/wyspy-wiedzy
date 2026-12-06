@@ -366,7 +366,7 @@ describe('rozdziały i kartkówki od rodzica', () => {
       ['Gramatyka', 4],
       ['Ortografia', 3],
       ['Czytanie', 1],
-      ['Lektury', 3],
+      ['Lektury', 6],
     ]);
   });
 });
